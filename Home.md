@@ -1,1 +1,2 @@
-Welcome to the CheckNode wiki!
+Test for the wiki.
+Update.
