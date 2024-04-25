@@ -1,8 +1,8 @@
 # How to create a bi-directional updated wiki
 Original repo:
-1. [Optional] If you want the wiki at a different branch, please create a new branch branch_for_wiki for the wiki.
+1. [Optional] If you want the wiki at a different branch, please create a new branch `branch_for_wiki` for the wiki.
 1. Copy the `bi-directional-wiki.yaml` to the workflow
-1. Add the secret token TOKEN_FOR_WIKI to the repo. The access to the token must be set properly.
+1. Add the secret token `TOKEN_FOR_WIKI` to the repo. The access to the token must be set properly.
 1. Modify the `bi-directional-wiki.yaml` to match the repo, e.g. `GIT_AUTHOR_NAME`, `GIT_AUTHOR_EMAIL`, `token`, and `branch`.
 
 Forked repo:
