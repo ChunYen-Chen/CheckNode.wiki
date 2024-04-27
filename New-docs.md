@@ -120,12 +120,23 @@ The following is the outline of this document:
 
 1. **Initialize wiki**
    * Click `Action` > `Workflows` > `Sync doc to wiki` > `Run workflow` > choose `Branch: master` > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the master version.
-   ![image](https://github.com/ChunYen-Chen/CheckNode/assets/70311975/189376a2-c11f-4801-acc3-2656db6b31ef)
+
+   <img width="1414" alt="Screenshot 2024-04-27 at 11 20 57" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/2cd3d25b-160c-4fd7-8d4f-359675ed99ee">
 
 1. **Congratulations :tada:**
    * You finish the setup of the bi-directional updated wiki at forked repository!
 
 ## How to use it
+We treat the wiki page on the GitHub as a local in this method, and we use the workflow to approach the `pull` and `push` behavior of the wiki.
+### Change the wiki to specific branch version
+   * Click `Action` > `Workflows` > `Sync doc to wiki` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the specific branch version.
+
+   <img width="1414" alt="Screenshot 2024-04-27 at 11 20 57" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/2cd3d25b-160c-4fd7-8d4f-359675ed99ee">
+
+### Update the wiki content to specific branch
+   * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch is updated to the latest wiki.
+
+   <img width="1416" alt="Screenshot 2024-04-27 at 11 22 00" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1d5482a2-8c33-41ee-bd2b-f7119924db81">
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
