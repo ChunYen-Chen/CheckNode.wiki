@@ -31,7 +31,7 @@ The following is the outline of this document:
            uses: newrelic/wiki-sync-action@main
            with:
              source: wiki_docs
-             destination: wiki  # wiki repo
+             destination: wiki
              token: ${{ secrets.TOKEN_FOR_WIKI }}
              gitAuthorName: ${{ env.GIT_AUTHOR_NAME }}
              gitAuthorEmail: ${{ env.GIT_AUTHOR_EMAIL }}
@@ -137,6 +137,9 @@ We treat the wiki page on the GitHub as a local in this method, and we use the w
    * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch is updated to the latest wiki.
 
    <img width="1416" alt="Screenshot 2024-04-27 at 11 22 00" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1d5482a2-8c33-41ee-bd2b-f7119924db81">
+
+### Change the documents storage directory
+The documents are stored under directory `wiki_docs` by default. If you want to store the documents under your preference directory, please replace all the `wiki_docs` in `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` to your directory name.
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
