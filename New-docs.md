@@ -8,8 +8,8 @@ The following is the outline of this document:
 * [Reference](https://github.com/ChunYen-Chen/CheckNode/wiki/New-docs#Reference)
 
 ## Setup the original repository
-1. **Copy the `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml`**
-   * Copy the `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` under `.github/workflows`.
+1. **Copy `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml`**
+   * Copy `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` under `.github/workflows`.
    ### `sync-doc-to-wiki.yml`
    ```YAML
    name: Sync doc to wiki
