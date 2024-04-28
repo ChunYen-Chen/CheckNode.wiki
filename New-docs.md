@@ -83,7 +83,7 @@ The following is the outline of this document:
    <img width="1208" alt="Screenshot 2024-04-26 at 23 50 38" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/adb7656b-ab65-40f5-8b25-37d302cf4e77">
 
 1. **Congratulations :tada:**
-   * * You finish the setup of the bi-directional updated wiki!
+   * You finish the setup of the bi-directional updated wiki!
 
 ## Setup forked repository
 1. **Fork the repository**
