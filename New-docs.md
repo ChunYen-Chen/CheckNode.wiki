@@ -8,6 +8,11 @@ The following is the outline of this document:
 * [Reference](https://github.com/ChunYen-Chen/CheckNode/wiki/New-docs#Reference)
 
 ## Setup the original repository
+1. **Create directory**
+   * Create a directory called `wiki_doc` to store the wiki documents.
+
+   NOTE: The documents are stored under the directory `wiki_docs` by default. If you want to store the documents under your preference directory, please replace all the `wiki_docs` in `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` with your preference directory name.
+
 1. **Copy `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml`**
    * Copy `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` under `.github/workflows`.
    ### `sync-doc-to-wiki.yml`
@@ -78,7 +83,7 @@ The following is the outline of this document:
    
    ![image](https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1e7a7a4e-924f-442d-8f96-d48e4f1dc783)
 
-   * Click `New repository secrets`, and then you will see the following. Please replace `<your personal access token>` to your token at `Secret`. 
+   * Click `New repository secrets`, then you will see the following. Please replace `<your personal access token>` to your token at `Secret`. 
 
    <img width="1208" alt="Screenshot 2024-04-26 at 23 50 38" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/adb7656b-ab65-40f5-8b25-37d302cf4e77">
 
@@ -124,22 +129,19 @@ The following is the outline of this document:
    <img width="1414" alt="Screenshot 2024-04-27 at 11 20 57" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/2cd3d25b-160c-4fd7-8d4f-359675ed99ee">
 
 1. **Congratulations :tada:**
-   * You finish the setup of the bi-directional updated wiki at forked repository!
+   * You finish the setup of the bi-directional updated wiki at the forked repository!
 
 ## How to use it
-We treat the wiki page on the GitHub as a local in this method, and we use the workflow to approach the `pull` and `push` behavior of the wiki.
-### Change the wiki to specific branch version
+We treat the wiki page on GitHub as a local in this method, and we use the workflow to approach the `pull` and `push` behavior of the wiki.
+### Change the wiki to the specific branch version
    * Click `Action` > `Workflows` > `Sync doc to wiki` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the wiki is also updated to the specific branch version.
 
    <img width="1414" alt="Screenshot 2024-04-27 at 11 20 57" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/2cd3d25b-160c-4fd7-8d4f-359675ed99ee">
 
-### Update the wiki content to specific branch
-   * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch is updated to the latest wiki.
+### Update the wiki content to the specific branch
+   * Click `Action` > `Workflows` > `Sync wiki to doc` > `Run workflow` > choose the specific branch > Click green `Run workflow`. Once the workflow is done, the docs in the specific branch are updated to the latest wiki.
 
    <img width="1416" alt="Screenshot 2024-04-27 at 11 22 00" src="https://github.com/ChunYen-Chen/CheckNode/assets/70311975/1d5482a2-8c33-41ee-bd2b-f7119924db81">
-
-### Change the documents storage directory
-The documents are stored under directory `wiki_docs` by default. If you want to store the documents under your preference directory, please replace all the `wiki_docs` in `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` to your directory name.
 
 ## Reference
 1. [Bi-directional Wiki Sync Action](https://github.com/marketplace/actions/bi-directional-wiki-sync-action)
