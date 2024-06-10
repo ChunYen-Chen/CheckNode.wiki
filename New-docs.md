@@ -9,7 +9,7 @@ The following is the outline of this document:
 
 ## Setup the original repository
 1. **Create directory**
-   * Create a directory called `wiki_doc` to store the wiki documents.
+   * Create a directory called `wiki_docs` to store the wiki documents.
 
    NOTE: The documents are stored under the directory `wiki_docs` by default. If you want to store the documents under your preference directory, please replace all the `wiki_docs` in `sync-doc-to-wiki.yml` and `sync-wiki-to-doc.yml` with your preference directory name.
 
