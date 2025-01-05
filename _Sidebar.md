@@ -8,7 +8,7 @@
 * [[ Quick Start | Quick-Start ]]
 
 <details open>
-  <summary>[[ Installation | Installation ]]</summary>
+  <summary>          [[ Installation | Installation ]]</summary>
 
   * [[ Machine Configuration File | Installation:-Machine-Configuration-File ]]
   * [[ External Libraries | Installation:-External-Libraries ]]
